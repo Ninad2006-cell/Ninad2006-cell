@@ -6,10 +6,13 @@
   <a href="https://leetcode.com/u/NinadDhote/">Problem solving</a>
 </p>
 
-I'm a B.Tech student at **VJTI Mumbai**. I build full-stack apps and experiment with machine learning. My favourite projects start with a question I can test, like how much fog it takes to confuse a traffic sign detector.
+I'm a B.Tech student at **VJTI Mumbai**, passionate about full-stack development and machine learning. I enjoy stumbling upon challenging problems and discovering unique, elegant solutions to them.
 
-Lately, I've been exploring how to build AI assistants that can search documents and show where their answers came from.
+I firmly believe that:
 
+> ***“There are always multiple ways to solve a problem, yet the best solution isn't necessarily the cleverest or the most complex—it's the most transparent. True elegance lies in stripping away complexity until the underlying logic becomes intuitive enough for anyone to follow.”***
+
+I'm currently exploring the field of **Artificial Intelligence and Machine Learning** to solve real-world problems while continuously sharpening my problem-solving skills through **Data Structures and Algorithms**.
 ## Selected projects
 
 | Project | What I worked on | Tools |
